@@ -1,0 +1,12 @@
+Input records: 17
+Clean records: 15
+Exact duplicates removed: 1
+
+Category-wise totals:
+     category  amount
+         Food  1225.0
+        Bills  1079.0
+Entertainment   399.0
+    Transport   165.0
+     Shopping    95.0
+Uncategorized    60.0
